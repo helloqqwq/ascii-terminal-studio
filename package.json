@@ -1,0 +1,13 @@
+{
+  "name": "ascii-terminal-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "本地视频转 ASCII 动画并在真实终端窗口播放",
+  "scripts": {
+    "start": "node server/index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
